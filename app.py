@@ -3,7 +3,7 @@ import pandas as pd
 from datetime import date
 
 # Load student data
-FILE_NAME = 'CT ATTENDANCE.xlsx - Sheet1.csv'
+FILE_NAME = 'CT ATTENDANCE.csv'
 
 def load_data():
     return pd.read_csv(FILE_NAME)
